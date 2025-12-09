@@ -17,16 +17,12 @@ import java.sql.SQLException;
  * @author dag13
  */
 public class Conexion {
-    String usuario ="root";
-    String clave = "admin";
-    String url = "jdbc:mysql://localhost:3306/autobuses?useSSL=false&serverTimezone=UTC";
+    String usuario ="u45foplwxbgwy";
+    String clave = "camaronesITSON";
+    String url = "jdbc:mysql://pitalla.mx/db3b3p76lp779g?serverTimezone=UTC";
     Connection con;
     Statement stmt;
     ResultSet rs;
-
-//    String url ="jdbc:mysql://pitalla.mx/db3b3p76lp779g?serverTimezone=UTC";
-//    String url ="jdbc:mysql://localhost:3306/autobuses?useSSL=false&serverTimezone=UTC";
-
 
     public Conexion() {
         try {
